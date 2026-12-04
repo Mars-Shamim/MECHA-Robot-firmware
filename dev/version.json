@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6-dev+classic",
-  "url": "https://github.com/Mars-Shamim/MECHA-Robot-firmware/releases/download/v1.0.6-dev/mecha_os.bin",
-  "sounds_url": "https://github.com/Mars-Shamim/MECHA-Robot-firmware/releases/download/v1.0.6-dev/sounds.bin",
-  "notes": "Developer test build (v1.0.6-dev): generative face drawing via Gemini (mcp.ui.face_draw), custom AI-generated expressions fallback (mcp.ui.face_emotion), mcp.ui.face_clear, and dev OTA channel support (fw_manifest/fw_channel)."
+  "version": "1.0.7-dev+classic",
+  "url": "https://github.com/Mars-Shamim/MECHA-Robot-firmware/releases/download/v1.0.7-dev/mecha_os.bin",
+  "sounds_url": "https://github.com/Mars-Shamim/MECHA-Robot-firmware/releases/download/v1.0.7-dev/sounds.bin",
+  "notes": "Developer test build (v1.0.7-dev): front obstacle sensor disabled (MECHA_OBSTACLE_SENSOR_ENABLED=0) while unmounted, plus generative face canvas (face_draw/face_emotion/face_clear) and dev OTA channel."
 }
