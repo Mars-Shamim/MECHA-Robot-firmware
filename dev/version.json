@@ -2,5 +2,5 @@
   "version": "1.0.10-dev+classic",
   "url": "https://github.com/Mars-Shamim/MECHA-Robot-firmware/releases/download/v1.0.10-dev/mecha_os.bin",
   "sounds_url": "https://github.com/Mars-Shamim/MECHA-Robot-firmware/releases/download/v1.0.10-dev/sounds.bin",
-  "notes": "v1.0.10-dev: Optimized build without MultiNet (-692 KB flash, -3 MB PSRAM, -10 KB internal SRAM, 0 ms voice routing delay), LVGL 22 ms refresh tuning, strict single-tasking (force-stop previous app), and PSRAM-safe OTA."
+  "notes": "Unified single-color eye expressions, cute pet sounds, Groq Whisper English translation (dual-language), Groq Pet Brain & Orpheus English TTS"
 }
