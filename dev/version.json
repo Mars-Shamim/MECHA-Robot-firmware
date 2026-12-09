@@ -2,5 +2,5 @@
   "version": "1.0.10-dev+classic",
   "url": "https://github.com/Mars-Shamim/MECHA-Robot-firmware/releases/download/v1.0.10-dev/mecha_os.bin",
   "sounds_url": "https://github.com/Mars-Shamim/MECHA-Robot-firmware/releases/download/v1.0.10-dev/sounds.bin",
-  "notes": "v1.0.10-dev: Fix OTA install memory exhaustion (PSRAM OTA + RunOnInternalStack, 8 KB redirect header buffer, PSRAM task reaper, auto dev manifest) and enforce strict single-tasking (force-stop music/voice/recorder/game/photo on app switch and free RAM buffers)."
+  "notes": "v1.0.10-dev: Optimized build without MultiNet (-692 KB flash, -3 MB PSRAM, -10 KB internal SRAM, 0 ms voice routing delay), LVGL 22 ms refresh tuning, strict single-tasking (force-stop previous app), and PSRAM-safe OTA."
 }
